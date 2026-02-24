@@ -8,6 +8,7 @@ public interface ContactoRepository {
     List<Contacto> obtenerTodos();
     Contacto obtenerPorId(Long id);
     Contacto guardar(Contacto contacto);
+    Contacto actualizar(Long id, Contacto contacto);
     void eliminar(Long id);
 }
 

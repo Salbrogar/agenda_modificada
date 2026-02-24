@@ -28,6 +28,10 @@ public class ContactoServiceImpl implements ContactoService {
         return contactoRepository.guardar(contacto);
     }
     @Override
+    public Contacto actualizar(Long id, Contacto contacto) {
+        return contactoRepository.actualizar(id, contacto);
+    }
+    @Override
     public void eliminar(Long id) {
         contactoRepository.eliminar(id);
     }

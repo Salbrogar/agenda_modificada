@@ -35,6 +35,16 @@ public class ContactoRepositoryImpl implements ContactoRepository {
         return contacto;
     }
     @Override
+    public Contacto actualizar(Long id, Contacto contacto) {
+        Contacto contactoExistente = contactos.get(id);
+        if (contactoExistente != null) {
+            contactoExistente.setNombre(contacto.getNombre());
+            contactoExistente.setTelefono(contacto.getTelefono());
+            return contactoExistente;
+        }
+        return null;
+    }
+    @Override
     public void eliminar(Long id) {
         contactos.remove(id);
     }

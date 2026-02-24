@@ -32,6 +32,11 @@ public class ContactoController {
         return contactoService.guardar(contacto);
     }
 
+    @PutMapping("/{id}")
+    public Contacto actualizar(@PathVariable Long id, @RequestBody Contacto contacto) {
+        return contactoService.actualizar(id, contacto);
+    }
+
     @DeleteMapping("/{id}")
     public void eliminar(@PathVariable Long id) {
         contactoService.eliminar(id);
